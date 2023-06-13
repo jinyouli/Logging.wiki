@@ -7,3 +7,6 @@ uwsgi --socket 127.0.0.1:3031 --http 103.79.77.166:5000 -w manage:app  --chdir /
 2、关闭ubuntu进程
 
 fuser -k 8000/tcp
+
+3、下载依赖
+pip install -r requirements.txt
